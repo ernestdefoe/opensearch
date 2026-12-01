@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Api\Controller;
+namespace ErnestDefoe\OpenSearch\Api\Controller;
 
-use Ernestdefoe\OpenSearch\Job\RebuildJob;
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\Job\RebuildJob;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Queue\Queue;
 use Laminas\Diactoros\Response\JsonResponse;

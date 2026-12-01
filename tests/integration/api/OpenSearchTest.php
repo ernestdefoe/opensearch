@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Tests\integration\api;
+namespace ErnestDefoe\OpenSearch\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
-use Ernestdefoe\OpenSearch\Tests\integration\FakeCluster;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\Tests\integration\FakeCluster;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Settings\SettingsRepositoryInterface;
@@ -342,9 +342,9 @@ class OpenSearchTest extends TestCase
         $container = $this->app()->getContainer();
 
         foreach ([
-            \Ernestdefoe\OpenSearch\Search\Discussion\OpenSearchDiscussionSearcher::class => \Flarum\Discussion\Search\DiscussionSearcher::class,
-            \Ernestdefoe\OpenSearch\Search\User\OpenSearchUserSearcher::class => \Flarum\User\Search\UserSearcher::class,
-            \Ernestdefoe\OpenSearch\Search\Post\OpenSearchPostSearcher::class => \Flarum\Post\Filter\PostSearcher::class,
+            \ErnestDefoe\OpenSearch\Search\Discussion\OpenSearchDiscussionSearcher::class => \Flarum\Discussion\Search\DiscussionSearcher::class,
+            \ErnestDefoe\OpenSearch\Search\User\OpenSearchUserSearcher::class => \Flarum\User\Search\UserSearcher::class,
+            \ErnestDefoe\OpenSearch\Search\Post\OpenSearchPostSearcher::class => \Flarum\Post\Filter\PostSearcher::class,
         ] as $mine => $core) {
             $filters = $container->make('flarum.search.filters');
             $this->assertNotEmpty($filters[$core] ?? [], "core registers filters for $core");

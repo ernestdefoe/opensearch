@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search\User;
+namespace ErnestDefoe\OpenSearch\Search\User;
 
-use Ernestdefoe\OpenSearch\Search\AbstractOpenSearchFulltextFilter;
+use ErnestDefoe\OpenSearch\Search\AbstractOpenSearchFulltextFilter;
 
 class FulltextFilter extends AbstractOpenSearchFulltextFilter
 {

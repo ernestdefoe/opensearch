@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Job;
+namespace ErnestDefoe\OpenSearch\Job;
 
-use Ernestdefoe\OpenSearch\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\OpenSearch\Search\Post\PostIndexer;
-use Ernestdefoe\OpenSearch\Search\User\UserIndexer;
+use ErnestDefoe\OpenSearch\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\OpenSearch\Search\Post\PostIndexer;
+use ErnestDefoe\OpenSearch\Search\User\UserIndexer;
 use Flarum\Queue\AbstractJob;
 use Illuminate\Contracts\Container\Container;
 

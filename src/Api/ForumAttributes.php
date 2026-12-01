@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Api;
+namespace ErnestDefoe\OpenSearch\Api;
 
-use Ernestdefoe\OpenSearch\Search\OpenSearchDriver;
+use ErnestDefoe\OpenSearch\Search\OpenSearchDriver;
 use Flarum\Api\Schema\Attribute;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;

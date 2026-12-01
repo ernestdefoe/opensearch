@@ -1,21 +1,21 @@
 <?php
 
-use Ernestdefoe\OpenSearch\Api\Controller\RebuildController;
-use Ernestdefoe\OpenSearch\Api\Controller\TestConnectionController;
-use Ernestdefoe\OpenSearch\Api\ForumAttributes;
-use Ernestdefoe\OpenSearch\Console\IndexCommand;
-use Ernestdefoe\OpenSearch\Provider\SearchProvider;
-use Ernestdefoe\OpenSearch\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\OpenSearch\Search\Discussion\FulltextFilter as DiscussionFulltextFilter;
-use Ernestdefoe\OpenSearch\Search\Discussion\OpenSearchDiscussionSearcher;
-use Ernestdefoe\OpenSearch\Search\Discussion\PostReindexer;
-use Ernestdefoe\OpenSearch\Search\OpenSearchDriver;
-use Ernestdefoe\OpenSearch\Search\Post\FulltextFilter as PostFulltextFilter;
-use Ernestdefoe\OpenSearch\Search\Post\OpenSearchPostSearcher;
-use Ernestdefoe\OpenSearch\Search\Post\PostIndexer;
-use Ernestdefoe\OpenSearch\Search\User\FulltextFilter as UserFulltextFilter;
-use Ernestdefoe\OpenSearch\Search\User\OpenSearchUserSearcher;
-use Ernestdefoe\OpenSearch\Search\User\UserIndexer;
+use ErnestDefoe\OpenSearch\Api\Controller\RebuildController;
+use ErnestDefoe\OpenSearch\Api\Controller\TestConnectionController;
+use ErnestDefoe\OpenSearch\Api\ForumAttributes;
+use ErnestDefoe\OpenSearch\Console\IndexCommand;
+use ErnestDefoe\OpenSearch\Provider\SearchProvider;
+use ErnestDefoe\OpenSearch\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\OpenSearch\Search\Discussion\FulltextFilter as DiscussionFulltextFilter;
+use ErnestDefoe\OpenSearch\Search\Discussion\OpenSearchDiscussionSearcher;
+use ErnestDefoe\OpenSearch\Search\Discussion\PostReindexer;
+use ErnestDefoe\OpenSearch\Search\OpenSearchDriver;
+use ErnestDefoe\OpenSearch\Search\Post\FulltextFilter as PostFulltextFilter;
+use ErnestDefoe\OpenSearch\Search\Post\OpenSearchPostSearcher;
+use ErnestDefoe\OpenSearch\Search\Post\PostIndexer;
+use ErnestDefoe\OpenSearch\Search\User\FulltextFilter as UserFulltextFilter;
+use ErnestDefoe\OpenSearch\Search\User\OpenSearchUserSearcher;
+use ErnestDefoe\OpenSearch\Search\User\UserIndexer;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Discussion\Discussion;
 use Flarum\Extend;

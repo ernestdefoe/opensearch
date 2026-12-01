@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search;
+namespace ErnestDefoe\OpenSearch\Search;
 
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
 use Flarum\Search\AbstractFulltextFilter;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\Search\SearchState;

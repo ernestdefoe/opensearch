@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search\Post;
+namespace ErnestDefoe\OpenSearch\Search\Post;
 
 use Flarum\Post\Filter\PostSearcher;
 

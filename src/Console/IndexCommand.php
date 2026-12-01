@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Console;
+namespace ErnestDefoe\OpenSearch\Console;
 
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
-use Ernestdefoe\OpenSearch\Search\Discussion\DiscussionIndexer;
-use Ernestdefoe\OpenSearch\Search\Post\PostIndexer;
-use Ernestdefoe\OpenSearch\Search\User\UserIndexer;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\Search\Discussion\DiscussionIndexer;
+use ErnestDefoe\OpenSearch\Search\Post\PostIndexer;
+use ErnestDefoe\OpenSearch\Search\User\UserIndexer;
 use Flarum\Console\AbstractCommand;
 use Flarum\Search\IndexerInterface;
 use Symfony\Component\Console\Input\InputOption;

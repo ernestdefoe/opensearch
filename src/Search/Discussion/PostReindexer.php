@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search\Discussion;
+namespace ErnestDefoe\OpenSearch\Search\Discussion;
 
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Search\IndexerInterface;

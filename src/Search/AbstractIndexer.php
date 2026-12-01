@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search;
+namespace ErnestDefoe\OpenSearch\Search;
 
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
 use Flarum\Search\IndexerInterface;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Database\Eloquent\Builder;

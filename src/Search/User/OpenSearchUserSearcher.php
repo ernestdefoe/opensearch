@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search\User;
+namespace ErnestDefoe\OpenSearch\Search\User;
 
 use Flarum\User\Search\UserSearcher;
 

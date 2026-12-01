@@ -29,12 +29,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\OpenSearch\\": "src/"
-        }
+            "ErnestDefoe\\OpenSearch\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\OpenSearch\\Tests\\": "tests/"
+            "ErnestDefoe\\OpenSearch\\Tests\\": "tests/"
         }
     },
     "extra": {

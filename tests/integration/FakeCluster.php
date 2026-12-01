@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Tests\integration;
+namespace ErnestDefoe\OpenSearch\Tests\integration;
 
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
 
 /**
  * The connection, with the cluster replaced by a script: every request is

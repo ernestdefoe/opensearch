@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search\User;
+namespace ErnestDefoe\OpenSearch\Search\User;
 
-use Ernestdefoe\OpenSearch\Search\AbstractIndexer;
+use ErnestDefoe\OpenSearch\Search\AbstractIndexer;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;
 

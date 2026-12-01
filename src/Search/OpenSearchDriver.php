@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Search;
+namespace ErnestDefoe\OpenSearch\Search;
 
 use Flarum\Search\AbstractDriver;
 

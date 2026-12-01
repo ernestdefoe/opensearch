@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch;
+namespace ErnestDefoe\OpenSearch;
 
 use Flarum\Foundation\Config;
 use Flarum\Settings\SettingsRepositoryInterface;

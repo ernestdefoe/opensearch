@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\OpenSearch\Provider;
+namespace ErnestDefoe\OpenSearch\Provider;
 
-use Ernestdefoe\OpenSearch\OpenSearchConnection;
-use Ernestdefoe\OpenSearch\Search\Discussion\OpenSearchDiscussionSearcher;
-use Ernestdefoe\OpenSearch\Search\Post\OpenSearchPostSearcher;
-use Ernestdefoe\OpenSearch\Search\User\OpenSearchUserSearcher;
+use ErnestDefoe\OpenSearch\OpenSearchConnection;
+use ErnestDefoe\OpenSearch\Search\Discussion\OpenSearchDiscussionSearcher;
+use ErnestDefoe\OpenSearch\Search\Post\OpenSearchPostSearcher;
+use ErnestDefoe\OpenSearch\Search\User\OpenSearchUserSearcher;
 use Flarum\Discussion\Search\DiscussionSearcher;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Post\Filter\PostSearcher;
@@ -43,6 +43,12 @@ class SearchProvider extends AbstractServiceProvider
     public function register(): void
     {
         $this->container->singleton(OpenSearchConnection::class);
+
+        // The namespace was Ernestdefoe\OpenSearch\ (lower-case d) until this release: an extension that still
+        // resolves these by that spelling gets the same shared instance (container keys are case-sensitive).
+        foreach ([OpenSearchConnection::class] as $abstract) {
+            $this->container->alias($abstract, 'Ernestdefoe'.substr($abstract, 11)); // standards-ok: compat spelling
+        }
     }
 
     /**
